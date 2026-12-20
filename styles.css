@@ -1,5 +1,5 @@
 /* ===========================================================
-   Aldergate Motor Co. — design tokens
+   SUPA Cars.co — design tokens
    =========================================================== */
 :root{
   --ink:        #12202b;
@@ -33,6 +33,10 @@ body{
 img{ max-width:100%; display:block; }
 a{ color: inherit; }
 h1,h2,h3{ margin:0; font-family: var(--serif); font-weight: 400; }
+
+/* Makes the "hidden" attribute win over display rules like .card{display:flex}.
+   Without this, the search filter would not hide anything. */
+[hidden]{ display: none !important; }
 
 :focus-visible{
   outline: 2px solid var(--ember);
@@ -196,6 +200,52 @@ h1,h2,h3{ margin:0; font-family: var(--serif); font-weight: 400; }
 
 .catalogue{ padding: 6rem 4rem; }
 
+/* ----- Search toolbar ----- */
+.toolbar{
+  display:flex;
+  flex-wrap: wrap;
+  align-items:center;
+  gap: 0.9rem;
+  max-width: 84rem;
+  margin: 0 auto 2rem;
+}
+.toolbar input,
+.toolbar select{
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.8rem 1rem;
+}
+.toolbar input{
+  flex: 1 1 18rem;
+  min-width: 0;
+}
+.toolbar select{
+  flex: 0 0 auto;
+  cursor: pointer;
+}
+.toolbar input:focus,
+.toolbar select:focus{
+  border-color: var(--ember);
+  outline: none;
+}
+.toolbar__count{
+  margin: 0;
+  margin-left: auto;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted-dark);
+}
+.catalogue__empty{
+  text-align:center;
+  padding: 3rem 1rem;
+  color: var(--muted-dark);
+}
+
 .catalogue__grid{
   display:grid;
   grid-template-columns: repeat(3, 1fr);
@@ -338,6 +388,8 @@ h1,h2,h3{ margin:0; font-family: var(--serif); font-weight: 400; }
 @media (max-width: 600px){
   .catalogue__grid{ grid-template-columns: 1fr; }
   .process__list li{ grid-template-columns: 1fr; }
+  .toolbar select{ flex: 1 1 100%; }
+  .toolbar__count{ margin-left: 0; flex: 1 1 100%; }
 }
 
 @media (prefers-reduced-motion: reduce){

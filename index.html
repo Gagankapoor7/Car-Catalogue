@@ -61,15 +61,29 @@
       <h2>Six on the floor this week</h2>
     </div>
 
+    <div class="toolbar">
+      <input type="search" id="search" placeholder="Search by name, engine, gearbox..." aria-label="Search cars">
+      <select id="brand" aria-label="Filter by brand">
+        <option value="all">All brands</option>
+        <option value="ferrari">Ferrari</option>
+        <option value="lamborghini">Lamborghini</option>
+        <option value="mercedes">Mercedes</option>
+        <option value="porsche">Porsche</option>
+        <option value="bmw">BMW</option>
+        <option value="corvette">Corvette</option>
+      </select>
+      <p id="count" class="toolbar__count"></p>
+    </div>
+
     <div class="catalogue__grid">
 
-      <article class="card">
+      <article class="card" data-brand="ferrari">
         <div class="card__img-wrap">
           <img src="images/01.jpg" alt="A vintage grand tourer coupé in racing green">
           <span class="card__stamp">Spec. No. 014</span>
         </div>
         <div class="card__body">
-          <h3>Ferrari purosagne <em>Coupé</em></h3>
+          <h3>Ferrari Purosangue <em>Coupé</em></h3>
           <p class="card__price">£64,500</p>
           <dl class="card__specs">
             <div><dt>Engine</dt><dd>4.2L Straight-Six</dd></div>
@@ -79,7 +93,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-brand="lamborghini">
         <div class="card__img-wrap">
           <img src="images/02.jpg" alt="A red twin-cam roadster with the top down">
           <span class="card__stamp">Spec. No. 019</span>
@@ -95,7 +109,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-brand="mercedes">
         <div class="card__img-wrap">
           <img src="images/03.jpg" alt="A dark blue turbocharged saloon parked on a quiet street">
           <span class="card__stamp">Spec. No. 022</span>
@@ -111,13 +125,13 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-brand="porsche">
         <div class="card__img-wrap">
           <img src="images/04.jpg" alt="A silver analog-era supercar viewed from the side">
           <span class="card__stamp">Spec. No. 027</span>
         </div>
         <div class="card__body">
-          <h3>Porche 911 <em>GT3RS</em></h3>
+          <h3>Porsche 911 <em>GT3RS</em></h3>
           <p class="card__price">£142,000</p>
           <dl class="card__specs">
             <div><dt>Engine</dt><dd>3.6L Flat-Six</dd></div>
@@ -127,7 +141,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-brand="bmw">
         <div class="card__img-wrap">
           <img src="images/05.jpg" alt="A cream and wood-panelled wagon parked near the coast">
           <span class="card__stamp">Spec. No. 031</span>
@@ -143,7 +157,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-brand="corvette">
         <div class="card__img-wrap">
           <img src="images/06.jpg" alt="A modern-classic coupé in matte grey">
           <span class="card__stamp">Spec. No. 038</span>
@@ -160,6 +174,8 @@
       </article>
 
     </div>
+
+    <p id="empty" class="catalogue__empty" hidden>No cars match your search. Try a different word or brand.</p>
   </section>
 
   <!-- PROCESS -->
@@ -226,5 +242,6 @@
   <p>&copy; 2026 SUPA Cars.co — a passion project!</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
