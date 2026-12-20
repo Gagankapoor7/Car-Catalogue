@@ -1,0 +1,17 @@
+# Car Catalogue
+
+Single-page car catalogue deployed on Azure Static Web Apps.
+
+![Screenshot](screenshots/Home.png)
+
+## Stack
+HTML, CSS, JavaScript · Azure Static Web Apps · GitHub Actions
+
+## How it deploys
+Push to main → GitHub Actions builds → live on Azure in about a minute.
+
+## Roadmap
+- [x] v1.0 Deploy with CI/CD
+- [ ] v1.1 Search and filters
+- [ ] v1.2 View counter (Azure Functions + database)
+- [ ] v1.3 Infrastructure as Code (Bicep)
