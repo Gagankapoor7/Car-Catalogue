@@ -9,6 +9,8 @@ Single-page car catalogue deployed on Azure Static Web Apps.
 ## Stack
 HTML, CSS, JavaScript · Azure Static Web Apps · GitHub Actions
 
+Disclaimer: The code has been written with the help of Ai
+
 ## How it deploys
 Push to main → GitHub Actions builds → live on Azure in about a minute.
 
@@ -17,6 +19,7 @@ https://brave-grass-035134e00.8.azurestaticapps.net/
 
 ## Roadmap
 - [x] v1.0 Deploy with CI/CD
-- [ ] v1.1 Search and filters
+- [x] v1.1 Search and filters
 - [ ] v1.2 View counter (Azure Functions + database)
 - [ ] v1.3 Infrastructure as Code (Bicep)
+
