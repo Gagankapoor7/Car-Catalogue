@@ -12,6 +12,9 @@ HTML, CSS, JavaScript · Azure Static Web Apps · GitHub Actions
 ## How it deploys
 Push to main → GitHub Actions builds → live on Azure in about a minute.
 
+## Live Link
+https://brave-grass-035134e00.8.azurestaticapps.net/
+
 ## Roadmap
 - [x] v1.0 Deploy with CI/CD
 - [ ] v1.1 Search and filters
