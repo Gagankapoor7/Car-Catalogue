@@ -5,6 +5,9 @@ Single-page car catalogue deployed on Azure Static Web Apps.
 ![Screenshot](screenshots/Home.png)
 ![Screenshot](screenshots/Console-1.png)
 ![Screenshot](screenshots/Console-2.png)
+![Screenshot](screenshots/visitors.png)
+![Screenshot](screenshots/cosmosdb.png)
+![Screenshot](screenshots/Console-3.png)
 
 ## Stack
 HTML, CSS, JavaScript · Azure Static Web Apps · GitHub Actions
