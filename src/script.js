@@ -25,3 +25,21 @@ function applyFilters() {
 search.addEventListener('input', applyFilters);
 brand.addEventListener('change', applyFilters);
 applyFilters();
+
+// ---- Visitor counter ----
+async function loadVisits() {
+  const el = document.getElementById('visit-count');
+  if (!el) return;
+  try {
+    // Count once per browser session, so refreshing doesn't inflate the number
+    const alreadyCounted = sessionStorage.getItem('visitCounted');
+    const res = await fetch('/api/visits', { method: alreadyCounted ? 'GET' : 'POST' });
+    if (!res.ok) throw new Error('API error ' + res.status);
+    const data = await res.json();
+    el.textContent = data.count.toLocaleString();
+    sessionStorage.setItem('visitCounted', '1');
+  } catch (err) {
+    el.parentElement.hidden = true; // hide the line if the API isn't reachable
+  }
+}
+loadVisits();
