@@ -20,6 +20,6 @@ https://brave-grass-035134e00.8.azurestaticapps.net/
 ## Roadmap
 - [x] v1.0 Deploy with CI/CD
 - [x] v1.1 Search and filters
-- [ ] v1.2 View counter (Azure Functions + database)
-- [ ] v1.3 Infrastructure as Code (Bicep)
+- [x] v1.2 View counter (Azure Functions + database)
+#- [ ] v1.3 Infrastructure as Code (Bicep)
 
